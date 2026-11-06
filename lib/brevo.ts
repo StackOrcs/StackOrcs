@@ -1,7 +1,7 @@
 export function getEmailConfig() {
   const from = {
     name: "StackOrcs",
-    email: process.env.BREVO_FROM_EMAIL?.trim() || "info@stackorcs.com",
+    email: process.env.BREVO_FROM_EMAIL?.trim() || "admin@stackorcs.com",
   };
   const replyTo = process.env.BREVO_REPLY_TO?.trim() || "vivekni1224@gmail.com";
   const recipient = process.env.CONTACT_RECIPIENT?.trim() || replyTo;
